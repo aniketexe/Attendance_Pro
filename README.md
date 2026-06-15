@@ -1,4 +1,4 @@
-# AttendancePro — Attendance Management System
+# Attendance Pro — Attendance Management System
 
 A full-stack attendance management system for companies with office, remote, and freelance employees. Clock in/out tracking, correction & leave workflows, payroll-ready reports, and role-based dashboards — with a clean, responsive, dark-mode-friendly UI.
 
